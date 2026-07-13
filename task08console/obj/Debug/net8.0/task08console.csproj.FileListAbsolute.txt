@@ -1,0 +1,6 @@
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.csproj.AssemblyReference.cache
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.AssemblyInfoInputs.cache
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.AssemblyInfo.cs
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.csproj.CoreCompileInputs.cache
+C:\Users\Влад\Desktop\practice2026\task08console\obj\Debug\net8.0\task08console.sourcelink.json
