@@ -1,0 +1,12 @@
+C:\Users\Влад\Desktop\practice2026\task07\bin\Debug\net8.0\task07.deps.json
+C:\Users\Влад\Desktop\practice2026\task07\bin\Debug\net8.0\task07.dll
+C:\Users\Влад\Desktop\practice2026\task07\bin\Debug\net8.0\task07.pdb
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.AssemblyInfoInputs.cache
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.AssemblyInfo.cs
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.csproj.CoreCompileInputs.cache
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.sourcelink.json
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.dll
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\refint\task07.dll
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\task07.pdb
+C:\Users\Влад\Desktop\practice2026\task07\obj\Debug\net8.0\ref\task07.dll
