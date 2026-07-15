@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "O0HiaEmarRQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Влад\\Desktop\\practice2026\\task11demo\\task11demo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Влад\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\5.3.0\\microsoft.codeanalysis.analyzers.5.3.0.nupkg.sha512",
+    "C:\\Users\\Влад\\.nuget\\packages\\microsoft.codeanalysis.common\\5.6.0\\microsoft.codeanalysis.common.5.6.0.nupkg.sha512",
+    "C:\\Users\\Влад\\.nuget\\packages\\microsoft.codeanalysis.csharp\\5.6.0\\microsoft.codeanalysis.csharp.5.6.0.nupkg.sha512",
+    "C:\\Users\\Влад\\.nuget\\packages\\system.codedom\\10.0.10\\system.codedom.10.0.10.nupkg.sha512",
+    "C:\\Users\\Влад\\.nuget\\packages\\system.collections.immutable\\10.0.1\\system.collections.immutable.10.0.1.nupkg.sha512",
+    "C:\\Users\\Влад\\.nuget\\packages\\system.reflection.metadata\\10.0.1\\system.reflection.metadata.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
