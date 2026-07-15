@@ -1,0 +1,16 @@
+C:\Users\Влад\Desktop\practice2026\task10plugins\bin\Debug\net8.0\task10plugins.deps.json
+C:\Users\Влад\Desktop\practice2026\task10plugins\bin\Debug\net8.0\task10plugins.dll
+C:\Users\Влад\Desktop\practice2026\task10plugins\bin\Debug\net8.0\task10plugins.pdb
+C:\Users\Влад\Desktop\practice2026\task10plugins\bin\Debug\net8.0\task10.dll
+C:\Users\Влад\Desktop\practice2026\task10plugins\bin\Debug\net8.0\task10.pdb
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.csproj.AssemblyReference.cache
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.AssemblyInfoInputs.cache
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.AssemblyInfo.cs
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.csproj.CoreCompileInputs.cache
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.sourcelink.json
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10pl.44289FBC.Up2Date
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.dll
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\refint\task10plugins.dll
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\task10plugins.pdb
+C:\Users\Влад\Desktop\practice2026\task10plugins\obj\Debug\net8.0\ref\task10plugins.dll
